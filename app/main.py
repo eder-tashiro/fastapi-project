@@ -4,8 +4,9 @@ app = FastAPI()
 
 fake_db = {
     1: {"id": 1, "name": "Item 1"},
-    2: {"id": 2, "name": "Item 2"}
+    2: {"id": 2, "name": "Item 2"},
 }
+
 
 @app.get("/items/{item_id}")
 def get_item(item_id: int):
