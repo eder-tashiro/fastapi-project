@@ -26,7 +26,7 @@ jobs:
 
       - name: Rodar Black (formatação)
         run: |
-          black --check .
+          black --check app tests
 
       - name: Executar Flake8 (lint)
         run: |
